@@ -9,8 +9,7 @@ https://agentic-ai-customer-support.streamlit.app/
 
 ## 🚀 Enterprise Agentic AI in Action
 
-![ABC Retail Multi-Agent Customer Support](docs/screenshots/01-home.png)
-
+![ABC Retail Multi-Agent Customer Support](Screenshot%202026-08-15%20221424.png)
 ### Why this is more than a chatbot
 
 ABC Retail is designed as an **agentic workflow**, not a conventional
