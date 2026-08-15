@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+langchain
+langgraph
+langchain-community
+faiss-cpu
+sentence-transformers
+torch
+torchvision
+langchain-openai

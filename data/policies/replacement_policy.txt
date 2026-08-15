@@ -1,0 +1,9 @@
+ABC Retail Replacement Policy
+
+Customers may request a replacement when an order is delayed by 7 days or more.
+
+Replacement is also available when the delivered product is damaged, defective, or incorrect.
+
+The agent must verify order details and eligibility before initiating a replacement.
+
+High-value replacement requests may require human approval.

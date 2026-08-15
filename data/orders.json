@@ -1,0 +1,32 @@
+{
+  "ORD-1042": {
+    "customer": "Rahul Sharma",
+    "product": "Laptop",
+    "amount": 65000,
+    "order_date": "2026-08-01",
+    "expected_delivery": "2026-08-05",
+    "status": "Delayed",
+    "delay_days": 8,
+    "courier": "BlueDart"
+  },
+  "ORD-1043": {
+    "customer": "Priya Mehta",
+    "product": "Headphones",
+    "amount": 8500,
+    "order_date": "2026-08-06",
+    "expected_delivery": "2026-08-10",
+    "status": "Delivered",
+    "delay_days": 0,
+    "courier": "Delhivery"
+  },
+  "ORD-1044": {
+    "customer": "Amit Verma",
+    "product": "Smartphone",
+    "amount": 45000,
+    "order_date": "2026-08-04",
+    "expected_delivery": "2026-08-09",
+    "status": "Delayed",
+    "delay_days": 4,
+    "courier": "Ecom Express"
+  }
+}

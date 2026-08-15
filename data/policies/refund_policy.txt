@@ -1,0 +1,10 @@
+ABC Retail Refund Policy
+
+Customers are eligible for a refund when an order is delayed by 7 days or more beyond the expected delivery date.
+
+For refunds up to ₹50,000, the system may automatically initiate the refund.
+
+For refunds above ₹50,000, human approval is mandatory before the refund can be processed.
+
+Refunds should be processed only after verifying the order status and customer eligibility.
+

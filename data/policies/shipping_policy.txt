@@ -1,0 +1,9 @@
+ABC Retail Shipping Policy
+
+Orders are normally delivered within the expected delivery window.
+
+If an order is delayed, the customer support agent should first verify the courier status and number of delay days.
+
+Delays of fewer than 7 days normally require the customer to wait for delivery unless the shipment is lost or damaged.
+
+Delays of 7 days or more may qualify for refund or replacement based on company policy.
