@@ -77,3 +77,42 @@ The application follows a **Supervisor / Manager multi-agent pattern**.
                                │
                                ▼
                        💬 FINAL RESPONSE
+
+---
+
+## 🚀 Run locally
+
+```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+cp .env.example .env               # add your OpenAI API key
+streamlit run app.py
+```
+
+Try the sample orders `ORD-1042` (delayed 8 days, ₹65,000 refund needs human approval), `ORD-1043` and `ORD-1044`.
+
+## 🧪 Tests
+
+```bash
+pip install pytest
+python -m pytest -q tests
+```
+
+Tests cover the order, delivery, refund-policy and refund tools, including the 7-day eligibility rule and the ₹50,000 human-approval limit. They need no API key.
+
+## 📁 Project structure
+
+```
+app.py                  Streamlit interface and execution trace
+agents/support_agent.py Supervisor, specialist agents and LLM setup
+tools/                  Order, delivery, refund-policy and refund tools
+rag/vector_store.py     Policy retrieval (FAISS)
+data/                   Sample orders and policy documents
+tests/                  Unit tests for the tools
+```
+
+## 📄 License
+
+MIT, see [LICENSE](LICENSE). Built by [Lavanya Srivastava](https://github.com/lavanya1402), Lavanya AI Consultancy.
+
